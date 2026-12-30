@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150">
+<defs><pattern id="d" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#9ad1bb"/></pattern></defs>
+<rect y="26" width="240" height="100" rx="50" fill="url(#d)"/>
+<ellipse cx="125" cy="131" rx="82" ry="9" fill="#d9eee5"/>
+<g stroke="#153e34" stroke-width="2.5" stroke-linejoin="round">
+<path fill="#279373" d="M68 28l39-16q4-2 10 0l68 12q8 2 8 11v71q0 7-7 10l-37 16z"/>
+<path fill="#b4f4d5" d="M68 28l39-16q4-2 10 0l68 12 3 2-42 16z"/>
+<g transform="matrix(1 .16 0 1 60 26)">
+<rect width="93" height="93" rx="10" fill="#70d7aa"/>
+<rect x="10" y="10" width="73" height="73" rx="6" fill="#e5fff2"/>
+<path fill="#215145" d="M6 22h9v14H6zm0 36h9v14H6z"/>
+<circle cx="49" cy="47" r="22" fill="#1d5949"/><circle cx="45" cy="47" r="22" fill="white"/>
+<circle cx="45" cy="47" r="17" fill="none" stroke-dasharray="2 5.63" stroke-width="4"/>
+<circle cx="45" cy="47" r="10" fill="#67d9a7"/><path d="M45 47l4-7"/>
+</g><path fill="#a6f2ca" d="M33 62q2 13 11 15-9 2-11 15-2-13-11-15 9-2 11-15zm176 19q2 10 9 12-7 2-9 12-2-10-9-12 7-2 9-12z"/></g></svg>
